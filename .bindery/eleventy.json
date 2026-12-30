@@ -1,5 +1,6 @@
 {
   "files": {
+    ".bindery/README.md": "52afa311c3026130cb60ddc8bab992e1627a5d3ddbafb9561d2eb6ee4f00b984",
     ".bindery/eleventy-reader.tgz": "3a27526b9407d9e34e1ff47cd92e956ecfdeb2c27faffb30f3b4eb03e7fa16f0",
     ".bindery/eleventy-tools.tgz": "e930a513c7083048e4c6654d5b642d3a118ed5454a4c9d285f6e33acae0b4973",
     ".github/actions/eleventy-setup/action.yml": "7aebc56c5ae6e35fd72898394042246ecbae8d633f885a5e09a5fecd9d045fb0",
