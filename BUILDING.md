@@ -62,7 +62,7 @@ Requires Node ≥ 22.
   canvas).
 - Astronomy is a single-volume book, so there are no duplicated shared
   pages and no `<link rel="canonical">` emissions.
-- `scripts/build-index.js` (postbuild) builds the MiniSearch index over
+- `eleventy-tools/search.js` (postbuild, managed by Bindery) builds the MiniSearch index over
   `_site/` (search runs client-side on the self-hosted copy of MiniSearch in
   `assets/js/vendor/`, populated by `npm run update:minisearch`). The payload
   is `{ index }` only — per-document title/url/preview ride along in the

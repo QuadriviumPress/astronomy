@@ -1,0 +1,9 @@
+{
+  "name": "astronomy",
+  "family": "cnxml",
+  "title": "Astronomy 2e",
+  "author": "OpenStax",
+  "license": "CC BY-NC-SA",
+  "siteUrl": "https://quadriviumpress.com/astronomy/",
+  "repositoryUrl": "https://github.com/QuadriviumPress/astronomy"
+}

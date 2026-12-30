@@ -3,7 +3,7 @@
 [![Deploy Eleventy site to Pages](https://github.com/QuadriviumPress/astronomy/actions/workflows/deploy.yml/badge.svg)](https://github.com/QuadriviumPress/astronomy/actions/workflows/deploy.yml)
 [![CI](https://github.com/QuadriviumPress/astronomy/actions/workflows/ci.yml/badge.svg)](https://github.com/QuadriviumPress/astronomy/actions/workflows/ci.yml)
 
-**Read online: <https://QuadriviumPress.github.io/astronomy/>**
+**Read online: <https://quadriviumpress.com/astronomy/>**
 
 This repository wraps the OpenStax
 [osbooks-astronomy](https://github.com/openstax/osbooks-astronomy)

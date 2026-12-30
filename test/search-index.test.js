@@ -15,14 +15,14 @@ const DOCS = [
     id: 1,
     title: '1.1 The Science of Astronomy',
     content: 'Astronomy is defined as the study of the objects that lie beyond our planet Earth.',
-    url: '/astronomy/astronomy-2e/1-1-the-science-of-astronomy/',
+    url: '/book/volume-1/1-1-the-science-of-astronomy/',
     preview: 'Astronomy is defined as the study…',
   },
   {
     id: 2,
     title: 'Preface',
     content: 'Welcome to Astronomy 2e, an OpenStax resource.',
-    url: '/astronomy/astronomy-2e/preface/',
+    url: '/book/volume-1/preface/',
     preview: 'Welcome to Astronomy 2e…',
   },
 ];
@@ -68,7 +68,7 @@ test('results round-trip through loadJS with title/url/preview attached', () => 
   assert.ok(results.length > 0, 'expected at least one hit');
   const [top] = results;
   assert.equal(top.title, '1.1 The Science of Astronomy');
-  assert.equal(top.url, '/astronomy/astronomy-2e/1-1-the-science-of-astronomy/');
+  assert.equal(top.url, '/book/volume-1/1-1-the-science-of-astronomy/');
   assert.match(top.preview, /Astronomy is defined as the study/);
 });
 
